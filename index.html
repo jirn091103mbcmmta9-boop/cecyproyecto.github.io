@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Materias 2° Semestre - CECyTEM</title>
+
+    <link rel="stylesheet" href="css/estiloo.css">
+</head>
+
+<body>
+    <!-- FONDO ANIMADO -->
+<div class="hojas">
+    <span>🍃</span>
+    <span>🌿</span>
+    <span>🍀</span>
+    <span>🍃</span>
+    <span>🌱</span>
+    <span>🍃</span>
+    <span>🌿</span>
+    <span>🍀</span>
+</div>
+<header>
+    <h1>Materias de 2° Semestre</h1>
+    <p id="fechaHora"></p>
+</header>
+
+<main class="contenedor">
+
+    <a href="materias/cultura-digital.html" class="tarjeta">Cultura Digital</a>
+    <a href="materias/lengua.html" class="tarjeta">Lengua y Comunicación</a>
+    <a href="materias/conservacion.html" class="tarjeta">Conservación de la Energía</a>
+    <a href="materias/sociales.html" class="tarjeta">Ciencias Sociales</a>
+    <a href="materias/ingles.html" class="tarjeta">Inglés II</a>
+    <a href="materias/diseña.html" class="tarjeta">Diseña Software</a>
+    <a href="materias/codifica.html" class="tarjeta">Codifica Software</a>
+    <a href="materias/implementa.html" class="tarjeta">Implementa Software</a>
+    <a href="materias/formulario.html" class="tarjeta">Formularios</a>
+
+</main>
+
+<footer>
+    CECyTEM 2° semestre
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+function actualizarFechaHora() {
+    const ahora = new Date();
+    const opciones = {
+        weekday: 'long',
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit'
+    };
+
+    document.getElementById('fechaHora').textContent =
+        ahora.toLocaleDateString('es-MX', opciones);
+}
+
+actualizarFechaHora();
+setInterval(actualizarFechaHora, 1000);
+</script>
+</body>
+</html>

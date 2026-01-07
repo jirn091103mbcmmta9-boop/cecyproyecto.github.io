@@ -1,0 +1,282 @@
+/* FUENTE GENERAL */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1b5e20, #2e7d32, #1e88e5);
+    color: #ffffff;
+}
+
+/* ENCABEZADO */
+header {
+    background-image: url("../imagenes/fondo-escuela.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 60px 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+}
+
+header h1 {
+    background: rgba(0,0,0,0.6);
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 2.5em;
+}
+
+/* FECHA Y HORA */
+#fechaHora {
+    margin-top: 5px;
+    font-size: 0.9em;
+    color: white;
+    text-align: center;
+}
+
+/* CONTENEDOR DE MATERIAS */
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+/* TARJETAS DE MATERIAS */
+.tarjeta {
+    background: white;
+    color: #1b5e20;
+    text-decoration: none;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+    transition: transform 0.4s, box-shadow 0.4s;
+    position: relative;
+    overflow: hidden;
+}
+
+/* EFECTO HOJAS / NATURALEZA */
+.tarjeta::before {
+    content: "🌿";
+    font-size: 80px;
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    opacity: 0.15;
+}
+
+/* HOVER */
+.tarjeta:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    background: #e3f2fd;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background: #000000;
+    color: #bbbbbb;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.8em;
+}
+/* ===== FORMULARIOS ===== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    color: #1b5e20;
+    font-weight: 600;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #1b5e20;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1em;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #1e88e5;
+    box-shadow: 0 0 8px rgba(30,136,229,0.6);
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #2e7d32, #1e88e5);
+    color: white;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.4);
+}
+
+#mensaje {
+    margin-top: 15px;
+    font-weight: bold;
+}
+/* ===== ANIMACIONES GENERALES ===== */
+
+/* Animación de entrada */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Aplicar animación */
+header, .tarjeta, section {
+    animation: aparecer 1s ease;
+}
+
+/* Tarjetas flotantes */
+.tarjeta {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-10px) scale(1.04);
+}
+
+/* ===== DETALLES DE NATURALEZA ===== */
+
+/* Hoja decorativa */
+.tarjeta::after {
+    content: "🍃";
+    position: absolute;
+    bottom: -10px;
+    left: -10px;
+    font-size: 60px;
+    opacity: 0.15;
+}
+
+/* ===== LINKS ===== */
+a {
+    color: #1e88e5;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #2e7d32;
+}
+
+/* ===== TÍTULOS ===== */
+h1, h2, h3 {
+    text-align: center;
+    letter-spacing: 1px;
+}
+/* ===== ANIMACIONES VISIBLES ===== */
+
+/* Entrada desde abajo */
+@keyframes entrar {
+    0% {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Aplicar entrada */
+.tarjeta {
+    animation: entrar 0.9s ease-out both;
+}
+
+/* Animación flotante continua */
+@keyframes flotar {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* SOLO cuando pasas el mouse */
+.tarjeta:hover {
+    animation: flotar 1.5s ease-in-out infinite;
+}
+
+/* Header con zoom suave */
+@keyframes zoomHeader {
+    from {
+        transform: scale(0.95);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+header {
+    animation: zoomHeader 1.2s ease-out;
+}
+/* ===== FONDO ANIMADO DE HOJAS ===== */
+header main, section, footer, nav {
+    position: relative;
+    z-index: 2;
+}
+.hojas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.hojas span {
+    position: absolute;
+    top: -10%;
+    font-size: 40px;
+    animation: caer linear infinite;
+    opacity: 0.6;
+}
+
+/* POSICIONES Y TIEMPOS DIFERENTES */
+.hojas span:nth-child(1) { left: 5%; animation-duration: 12s; }
+.hojas span:nth-child(2) { left: 15%; animation-duration: 9s; }
+.hojas span:nth-child(3) { left: 30%; animation-duration: 14s; }
+.hojas span:nth-child(4) { left: 45%; animation-duration: 10s; }
+.hojas span:nth-child(5) { left: 60%; animation-duration: 16s; }
+.hojas span:nth-child(6) { left: 75%; animation-duration: 11s; }
+.hojas span:nth-child(7) { left: 85%; animation-duration: 13s; }
+.hojas span:nth-child(8) { left: 95%; animation-duration: 15s; }
+
+/* ANIMACIÓN DE CAÍDA */
+@keyframes caer {
+    0% {
+        transform: translateY(-10%) rotate(0deg);
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+    }
+
+}

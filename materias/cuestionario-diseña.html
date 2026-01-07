@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cuestionario Diseña Software</title>
+    <link rel="stylesheet" href="../css/estiloo.css">
+</head>
+<body>
+
+<header class="encabezado">
+    <h1>Cuestionario Diseña Software</h1>
+</header>
+
+<main class="tarjeta">
+<form id="quiz">
+
+<!-- VERDADERO / FALSO -->
+<h3>Verdadero / Falso</h3>
+
+<div class="pregunta">
+<p>1. Los símbolos +, -, * y / son operadores.</p>
+<label><input type="radio" name="p1" value="v"> Verdadero</label><br>
+<label><input type="radio" name="p1" value="f"> Falso</label>
+</div>
+
+<div class="pregunta">
+<p>2. El método principal en Java es mainMethod().</p>
+<label><input type="radio" name="p2" value="v"> Verdadero</label><br>
+<label><input type="radio" name="p2" value="f"> Falso</label>
+</div>
+
+<div class="pregunta">
+<p>3. SHOW TABLE muestra todos los registros en MySQL.</p>
+<label><input type="radio" name="p3" value="v"> Verdadero</label><br>
+<label><input type="radio" name="p3" value="f"> Falso</label>
+</div>
+
+<div class="pregunta">
+<p>4. JTextField se usa solo para mostrar texto.</p>
+<label><input type="radio" name="p4" value="v"> Verdadero</label><br>
+<label><input type="radio" name="p4" value="f"> Falso</label>
+</div>
+
+<div class="pregunta">
+<p>5. La POO tiene tres pilares.</p>
+<label><input type="radio" name="p5" value="v"> Verdadero</label><br>
+<label><input type="radio" name="p5" value="f"> Falso</label>
+</div>
+
+<!-- OPCIÓN MÚLTIPLE -->
+<h3>Opción Múltiple</h3>
+
+<div class="pregunta">
+<p>6. NO es una sentencia cíclica:</p>
+<label><input type="radio" name="p6" value="a"> for</label><br>
+<label><input type="radio" name="p6" value="b"> while</label><br>
+<label><input type="radio" name="p6" value="c"> if</label><br>
+<label><input type="radio" name="p6" value="d"> do-while</label>
+</div>
+
+<div class="pregunta">
+<p>7. NO es tipo de dato común:</p>
+<label><input type="radio" name="p7" value="a"> int</label><br>
+<label><input type="radio" name="p7" value="b"> String</label><br>
+<label><input type="radio" name="p7" value="c"> boolean</label><br>
+<label><input type="radio" name="p7" value="d"> Lista</label>
+</div>
+
+<div class="pregunta">
+<p>8. Método principal en Java:</p>
+<label><input type="radio" name="p8" value="a"> public static void main(String[] args)</label><br>
+<label><input type="radio" name="p8" value="b"> public void main(String args)</label><br>
+<label><input type="radio" name="p8" value="c"> static public main(String[] args)</label><br>
+<label><input type="radio" name="p8" value="d"> public static main(String args[])</label>
+</div>
+
+<div class="pregunta">
+<p>9. Crear tabla en MySQL:</p>
+<label><input type="radio" name="p9" value="a"> CREATE DATABASE</label><br>
+<label><input type="radio" name="p9" value="b"> MAKE TABLE</label><br>
+<label><input type="radio" name="p9" value="c"> CREATE TABLE</label><br>
+<label><input type="radio" name="p9" value="d"> BUILD TABLE</label>
+</div>
+
+<div class="pregunta">
+<p>10. IDE para Java:</p>
+<label><input type="radio" name="p10" value="a"> Photoshop</label><br>
+<label><input type="radio" name="p10" value="b"> Eclipse</label><br>
+<label><input type="radio" name="p10" value="c"> Word</label><br>
+<label><input type="radio" name="p10" value="d"> Chrome</label>
+</div>
+
+<div class="pregunta">
+<p>11. Casilla de verificación en Java:</p>
+<label><input type="radio" name="p11" value="a"> JButton</label><br>
+<label><input type="radio" name="p11" value="b"> JPanel</label><br>
+<label><input type="radio" name="p11" value="c"> JCheckBox</label><br>
+<label><input type="radio" name="p11" value="d"> JTextField</label>
+</div>
+
+<div class="pregunta">
+<p>12. Gestor de base de datos:</p>
+<label><input type="radio" name="p12" value="a"> Java</label><br>
+<label><input type="radio" name="p12" value="b"> MySQL</label><br>
+<label><input type="radio" name="p12" value="c"> Eclipse</label><br>
+<label><input type="radio" name="p12" value="d"> HTML</label>
+</div>
+
+<div class="pregunta">
+<p>13. Sintaxis correcta del for:</p>
+<label><input type="radio" name="p13" value="a"> for (init; cond; act)</label><br>
+<label><input type="radio" name="p13" value="b"> for (cond; init; act)</label><br>
+<label><input type="radio" name="p13" value="c"> for (init; act; cond)</label><br>
+<label><input type="radio" name="p13" value="d"> for { init; cond; act }</label>
+</div>
+
+<!-- ABIERTAS -->
+<h3>Preguntas Abiertas</h3>
+
+<textarea placeholder="14. Formas de representar algoritmos"></textarea>
+<textarea placeholder="15. ¿Qué es POO y sus pilares?"></textarea>
+<textarea placeholder="16. ¿Qué es una clase y un método?"></textarea>
+<textarea placeholder="17. ¿Qué es un IDE y ejemplos?"></textarea>
+<textarea placeholder="18. Objetos JLabel, JButton y JPanel"></textarea>
+<textarea placeholder="19. ¿Qué es un gestor de BD?"></textarea>
+<textarea placeholder="20. Primary Key y Foreign Key"></textarea>
+
+<button type="button" onclick="calificar()">Calificar</button>
+<p id="resultado"></p>
+
+<a href="diseña.html" class="tarjeta">⬅ Volver a la materia</a>
+
+</form>
+</main>
+
+<script>
+function calificar() {
+    let puntos = 0;
+    const respuestas = {
+        p1:"v", p2:"f", p3:"f", p4:"f", p5:"f",
+        p6:"c", p7:"d", p8:"a", p9:"c", p10:"b",
+        p11:"c", p12:"b", p13:"a"
+    };
+
+    for (let p in respuestas) {
+        let r = document.querySelector(`input[name="${p}"]:checked`);
+        if (r && r.value === respuestas[p]) puntos++;
+    }
+
+    document.getElementById("resultado").innerHTML =
+        "Resultado: " + puntos + " / 13 correctas";
+}
+</script>
+
+</body>
+</html>
